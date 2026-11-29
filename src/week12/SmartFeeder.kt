@@ -27,6 +27,7 @@ fun main() {
     println("Stok kibble awal: $currentKibbleStock gr")
 
 
+
     println("\n=== JADWAL MAKAN PAGI ===")
 
     try {
@@ -41,6 +42,8 @@ fun main() {
         println("Error: ${e.message}")
     } catch (e: Exception) {
         println("Error umum: ${e.message}")
+    } finally {
+        println("Siklus pengecekan dispenser pagi selesai.")
     }
 
 }
