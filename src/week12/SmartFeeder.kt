@@ -18,3 +18,12 @@ fun dispenseKibble(
     println("Kibble berhasil dikeluarkan!")
     return availableGram - requestedGram
 }
+
+
+fun main() {
+    var currentKibbleStock = 50
+
+    println("=== SMART PET FEEDER ===")
+    println("Stok kibble awal: $currentKibbleStock gr")
+}
+
