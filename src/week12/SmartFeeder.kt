@@ -25,5 +25,23 @@ fun main() {
 
     println("=== SMART PET FEEDER ===")
     println("Stok kibble awal: $currentKibbleStock gr")
+
+
+    println("\n=== JADWAL MAKAN PAGI ===")
+
+    try {
+        currentKibbleStock = dispenseKibble(
+            requestedGram = 80,
+            availableGram = currentKibbleStock,
+            isJammed = false
+        )
+    } catch (e: DispenserJamException) {
+        println("Error: ${e.message}")
+    } catch (e: FoodEmptyException) {
+        println("Error: ${e.message}")
+    } catch (e: Exception) {
+        println("Error umum: ${e.message}")
+    }
+
 }
 
