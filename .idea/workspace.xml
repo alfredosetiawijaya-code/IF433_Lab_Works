@@ -61,12 +61,19 @@
     &quot;settings.editor.selected.configurable&quot;: &quot;project.propVCSSupport.DirectoryMappings&quot;
   }
 }</component>
-  <component name="RunManager" selected="Kotlin.TradingDashboardKt">
+  <component name="RunManager" selected="Kotlin.StudentSerializationKt">
     <configuration name="MainKt" type="JetRunConfigurationType" temporary="true" nameIsGenerated="true">
       <option name="MAIN_CLASS_NAME" value="UTS_142106_BenedictusAlfredoSetiawijaya.MainKt" />
       <module name="IF433_Lab_Works" />
       <shortenClasspath name="NONE" />
       <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="StudentSerializationKt" type="JetRunConfigurationType" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="week13.StudentSerializationKt" />
+      <module name="IF433_Lab_Works" />
       <method v="2">
         <option name="Make" enabled="true" />
       </method>
@@ -80,6 +87,7 @@
     </configuration>
     <recent_temporary>
       <list>
+        <item itemvalue="Kotlin.StudentSerializationKt" />
         <item itemvalue="Kotlin.TradingDashboardKt" />
         <item itemvalue="Kotlin.MainKt" />
       </list>
