@@ -106,4 +106,12 @@ fun main() {
         it.pnl
     }
 
+    println("=== VALID TRADE HISTORY ===")
+
+    loadedData.forEach {
+        println(it)
+    }
+
+    println("==== TOTAL PnL BERSIH: $totalPnl ====")
+
 }
